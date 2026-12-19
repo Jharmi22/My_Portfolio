@@ -254,6 +254,14 @@ align-items:center;justify-content:space-between;gap:26px;flex-wrap:wrap;positio
 .foot a{color:var(--muted);text-decoration:none;font-weight:600;margin-left:18px;}
 .foot a:hover{color:var(--red);}
 
+/* ---------- override Streamlit's default blue underlined links ---------- */
+[data-testid="stMarkdownContainer"] a.logo,[data-testid="stMarkdownContainer"] .nav-links a{color:var(--ink) !important;text-decoration:none !important;}
+[data-testid="stMarkdownContainer"] a.logo *{text-decoration:none !important;}
+[data-testid="stMarkdownContainer"] a.logo small{color:var(--muted) !important;}
+[data-testid="stMarkdownContainer"] .nav-links a:hover{color:var(--red) !important;}
+[data-testid="stMarkdownContainer"] .foot a{color:var(--muted) !important;text-decoration:none !important;}
+[data-testid="stMarkdownContainer"] .foot a:hover{color:var(--red) !important;}
+[data-testid="stMarkdownContainer"] a.btn,[data-testid="stMarkdownContainer"] a.soc{text-decoration:none !important;}
 @media (max-width:900px){
 .nav-links{display:none;}
 .hero,.about{grid-template-columns:1fr;}
